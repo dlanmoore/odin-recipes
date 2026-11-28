@@ -1,5 +1,6 @@
 # Calculator
-A web-based calculator coded with HTML, CSS, and JavaScript. Developed as part of the curriculum for [The Odin Project](https://theodinproject.com).
+A web-based calculator coded with HTML, CSS, and JavaScript.\
+Developed as part of the curriculum for [The Odin Project](https://theodinproject.com).
 
 ## Features:
 - **Basic Arithmetic:** Perform addition, subtraction, multiplication, and division using the `operate()` function.
