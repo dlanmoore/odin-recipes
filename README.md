@@ -12,4 +12,4 @@ Developed as part of the curriculum for [The Odin Project](https://theodinprojec
 
 #
 
-[https://github.com/dlanmoore/odin-recipes](https://github.com/dlanmoore/odin-recipes)
+Hosted at [dylanmoore.uk](https://recipes.dylanmoore.uk)
